@@ -1,0 +1,111 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Alfred Labs — free Solana tools that show you the truth before you click</title>
+<meta name="description" content="Free, open-source Solana tools. Read any transaction in plain English, check a token for rug risk, and swap with the token checked first. No wallet connect, no signup, nothing stored." />
+<link rel="canonical" href="https://alfredlabs.dev/" />
+<meta property="og:type" content="website" />
+<meta property="og:site_name" content="Alfred Labs" />
+<meta property="og:url" content="https://alfredlabs.dev/" />
+<meta property="og:title" content="Alfred Labs — free Solana tools that show you the truth before you click" />
+<meta property="og:description" content="Read any Solana transaction in plain English, check a token for rug risk, and swap with the token checked first. No wallet connect, no signup, nothing stored." />
+<meta property="og:image" content="https://alfredlabs.dev/og-image.png" />
+<meta name="twitter:card" content="summary_large_image" />
+<meta name="twitter:site" content="@Alfred_labs" />
+<meta name="twitter:title" content="Alfred Labs — free Solana tools" />
+<meta name="twitter:description" content="Read any Solana transaction in plain English, check a token for rug risk, and swap with the token checked first." />
+<meta name="twitter:image" content="https://alfredlabs.dev/og-image.png" />
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"Organization","name":"Alfred Labs","url":"https://alfredlabs.dev/","description":"Free, open-source Solana tools.","sameAs":["https://x.com/Alfred_labs","https://github.com/alfredlabsdev"]}
+</script>
+<style>
+  :root{
+    --bg:#0b0d10; --panel:#12161b; --line:#1e262f;
+    --ink:#e8eef5; --dim:#8b9bab; --accent:#2ee6a8; --accent-dim:#1b8f6a;
+  }
+  *{box-sizing:border-box}
+  body{
+    margin:0; background:var(--bg); color:var(--ink);
+    font:16px/1.6 ui-sans-serif,system-ui,-apple-system,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;
+    -webkit-font-smoothing:antialiased;
+  }
+  .wrap{max-width:860px;margin:0 auto;padding:0 24px}
+  header{padding:72px 0 8px}
+  .logo{font-size:26px;font-weight:700;letter-spacing:-.02em}
+  .logo span{color:var(--accent)}
+  .tag{color:var(--dim);margin-top:10px;font-size:17px;max-width:56ch}
+  h2{font-size:13px;letter-spacing:.12em;text-transform:uppercase;color:var(--dim);
+     margin:56px 0 16px;font-weight:600}
+  .grid{display:grid;gap:14px}
+  a.card{
+    display:block;text-decoration:none;color:inherit;background:var(--panel);
+    border:1px solid var(--line);border-radius:12px;padding:20px 22px;
+    transition:border-color .15s ease, transform .15s ease;
+  }
+  a.card:hover{border-color:var(--accent-dim);transform:translateY(-1px)}
+  .name{font-size:19px;font-weight:650;letter-spacing:-.01em}
+  .name em{font-style:normal;color:var(--accent)}
+  .what{color:var(--dim);margin-top:6px}
+  .meta{margin-top:12px;font-size:13px;color:var(--dim)}
+  .pill{display:inline-block;border:1px solid var(--line);border-radius:999px;
+        padding:2px 10px;margin-right:6px}
+  .note{color:var(--dim);font-size:15px;max-width:62ch}
+  footer{margin:64px 0 72px;padding-top:24px;border-top:1px solid var(--line);
+         color:var(--dim);font-size:14px}
+  footer a{color:var(--dim)}
+  footer a:hover{color:var(--accent)}
+</style>
+</head>
+<body>
+<div class="wrap">
+
+  <header>
+    <div class="logo">alfred<span>labs</span></div>
+    <p class="tag">Free, open-source Solana tools. Each one answers a single question you
+       actually have, in the browser, without asking for your wallet.</p>
+  </header>
+
+  <h2>Tools</h2>
+  <div class="grid">
+
+    <a class="card" href="/txplain/">
+      <div class="name">tx<em>plain</em></div>
+      <div class="what">Paste a transaction signature and read it in plain English —
+        status, fee, every balance change, which programs it touched, and why it failed.</div>
+      <div class="meta"><span class="pill">no wallet</span><span class="pill">no signup</span><span class="pill">reads public RPC</span></div>
+    </a>
+
+    <a class="card" href="/mintcheck/">
+      <div class="name">mint<em>check</em></div>
+      <div class="what">Paste a token mint and see the rug-risk flags before you buy: can
+        they print more supply, can they freeze your tokens, how concentrated are holders.</div>
+      <div class="meta"><span class="pill">no wallet</span><span class="pill">no signup</span><span class="pill">reads public RPC</span></div>
+    </a>
+
+    <a class="card" href="/swapcheck/">
+      <div class="name">swap<em>check</em></div>
+      <div class="what">A non-custodial swap that runs the token's checks before you sign.
+        Best route via Jupiter, risk shown while you can still walk away.</div>
+      <div class="meta"><span class="pill">non-custodial</span><span class="pill">your keys</span><span class="pill">checks first</span></div>
+    </a>
+
+  </div>
+
+  <h2>How these work</h2>
+  <p class="note">Every tool is a static page. It reads public on-chain data directly from
+     your browser — there is no backend of ours in the middle, no account, and nothing is
+     stored. The source is public and MIT licensed, so you can read exactly what each one
+     does before trusting it.</p>
+
+  <footer>
+    <a href="https://github.com/alfredlabsdev">GitHub</a> ·
+    <a href="https://x.com/Alfred_labs">@alfred_labs</a><br />
+    Not financial advice. A clean result is not a guarantee — these tools report what the
+    chain says, nothing more.
+  </footer>
+
+</div>
+</body>
+</html>
